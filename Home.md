@@ -13,6 +13,10 @@
 1. [Journal 5-1: Computer Science Trends and Artifact Update](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959122/Journal5-1_MWhittaker.docx)
 1. [Journal 6-1 Emerging Trends and Artifact Update](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959124/Journal6-1_MWhittaker.docx)
 
+### Examples of Expertise
+1. [DAT-220 Final Project Report](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959158/MWhittaker_DAT220_Finalproject.docx)
+1. [Open-GL Final Project](https://github.com/MWhittaker521/MWhittaker521.github.io/issues/10)
+
 
 
 
