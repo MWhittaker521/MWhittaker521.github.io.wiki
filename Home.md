@@ -8,6 +8,11 @@
 
 ###  Journals
 1. [Journal 2-1 What is a Code Review](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959111/Journal2-1_MWhittaker.docx)
+1. [Journal 3-1 ePortfolio and Marketing](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959113/Journal3-1_MWhittaker.docx)
+1. [Journal 4-1 Career Choice and Artifact Update](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959121/Journal4-1_MWhittaker.docx)
+1. [Journal 5-1: Computer Science Trends and Artifact Update](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959122/Journal5-1_MWhittaker.docx)
+1. [Journal 6-1 Emerging Trends and Artifact Update](https://github.com/MWhittaker521/MWhittaker521.github.io/files/1959124/Journal6-1_MWhittaker.docx)
+
 
 
 
